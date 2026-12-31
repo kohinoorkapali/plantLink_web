@@ -2,7 +2,7 @@
 import { usePathname } from "next/navigation";
 
 export default function AuthLayout({ children }: LayoutProps<"/">) {
-  const photo = usePathname() === "/login" ? "/login.jpg" : "/plants.jpg";
+  const photo = usePathname() === "/login" ? "/login.jpg" : "/register_photo.jpg";
 
   return (
     <div className="grid min-h-[calc(100dvh-65px)] md:grid-cols-[45%_1fr]">

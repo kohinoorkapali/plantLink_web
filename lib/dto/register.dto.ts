@@ -24,7 +24,7 @@ export class RegisterDto {
     @Matches(/^9[78]\d{8}$/, { message: "Use a 10-digit number starting with 98 or 97" })
     phone!: string;
 
-    @IsEmail({}, { message: "That email does not look right" })
+    @IsEmail({}, { message: "Please enter valid email" })
     email!: string;
 
     @Matches(/^(?=.*[A-Z])(?=.*\d).{8,}$/, { message: "Use 8+ characters with a capital letter and a number" })
